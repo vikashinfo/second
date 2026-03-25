@@ -1,0 +1,124 @@
+{
+  "products": [
+    {
+      "id": 101,
+      "title": "Classic Leather Handbag",
+      "slug": "classic-leather-handbag",
+      "brand": "UrbanStyle",
+      "category": "bags",
+      "price": 120,
+      "oldprice": 160,
+      "discountPercentage": 25,
+      "stock": 32,
+      "rating": 4.4,
+      "availabilityStatus": "In Stock",
+      "description": "Premium leather handbag designed for daily use with spacious compartments.",
+      "thumbnail": "https://picsum.photos/400/400?random=101",
+      "images": [
+        "https://picsum.photos/600/600?random=111",
+        "https://picsum.photos/600/600?random=112",
+        "https://picsum.photos/600/600?random=113"
+      ]
+    },
+    {
+      "id": 102,
+      "title": "Minimal White Sneakers",
+      "slug": "minimal-white-sneakers",
+      "brand": "StreetWalk",
+      "category": "shoes",
+      "price": 95,
+      "oldprice": 130,
+      "discountPercentage": 27,
+      "stock": 20,
+      "rating": 4.5,
+      "availabilityStatus": "In Stock",
+      "description": "Comfortable minimal white sneakers suitable for casual and daily wear.",
+      "thumbnail": "https://picsum.photos/400/400?random=102",
+      "images": [
+        "https://picsum.photos/600/600?random=121",
+        "https://picsum.photos/600/600?random=122",
+        "https://picsum.photos/600/600?random=123"
+      ]
+    },
+    {
+      "id": 103,
+      "title": "Men Slim Fit Denim Jacket",
+      "slug": "slim-fit-denim-jacket",
+      "brand": "DenimCo",
+      "category": "clothing",
+      "price": 150,
+      "oldprice": 199,
+      "discountPercentage": 24,
+      "stock": 14,
+      "rating": 4.3,
+      "availabilityStatus": "In Stock",
+      "description": "Trendy slim-fit denim jacket perfect for winter casual fashion.",
+      "thumbnail": "https://picsum.photos/400/400?random=103",
+      "images": [
+        "https://picsum.photos/600/600?random=131",
+        "https://picsum.photos/600/600?random=132",
+        "https://picsum.photos/600/600?random=133"
+      ]
+    },
+    {
+      "id": 104,
+      "title": "Wireless Over-Ear Headphones",
+      "slug": "wireless-overear-headphones",
+      "brand": "SoundBeat",
+      "category": "electronics",
+      "price": 180,
+      "oldprice": 240,
+      "discountPercentage": 25,
+      "stock": 18,
+      "rating": 4.6,
+      "availabilityStatus": "In Stock",
+      "description": "High-quality wireless headphones with noise cancellation and deep bass.",
+      "thumbnail": "https://picsum.photos/400/400?random=104",
+      "images": [
+        "https://picsum.photos/600/600?random=141",
+        "https://picsum.photos/600/600?random=142",
+        "https://picsum.photos/600/600?random=143"
+      ]
+    },
+    {
+      "id": 105,
+      "title": "Smart Fitness Watch",
+      "slug": "smart-fitness-watch",
+      "brand": "FitTrack",
+      "category": "electronics",
+      "price": 130,
+      "oldprice": 170,
+      "discountPercentage": 23,
+      "stock": 40,
+      "rating": 4.7,
+      "availabilityStatus": "In Stock",
+      "description": "Advanced smart fitness watch with heart rate monitoring and sleep tracking.",
+      "thumbnail": "https://picsum.photos/400/400?random=105",
+      "images": [
+        "https://picsum.photos/600/600?random=151",
+        "https://picsum.photos/600/600?random=152",
+        "https://picsum.photos/600/600?random=153"
+      ]
+    },
+    {
+      "id": 106,
+      "title": "Elegant Women's Shoulder Bag",
+      "slug": "elegant-shoulder-bag",
+      "brand": "BellaFashion",
+      "category": "bags",
+      "price": 110,
+      "oldprice": 150,
+      "discountPercentage": 26,
+      "stock": 22,
+      "rating": 4.2,
+      "availabilityStatus": "In Stock",
+      "description": "Elegant shoulder bag perfect for parties and casual outings.",
+      "thumbnail": "https://picsum.photos/400/400?random=106",
+      "images": [
+        "https://picsum.photos/600/600?random=161",
+        "https://picsum.photos/600/600?random=162",
+        "https://picsum.photos/600/600?random=163"
+      ]
+    }
+  ]
+}
